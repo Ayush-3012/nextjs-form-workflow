@@ -12,6 +12,6 @@ export const step2Schema = z.object({
   priority: z.enum(["low", "medium", "high"]),
 });
 
-export const fullFormSchema = step1Schema.extend(step2Schema);
+export const fullFormSchema = step1Schema.extend(step2Schema.shape);
 
 export type FormDataType = z.infer<typeof fullFormSchema>;
