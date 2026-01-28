@@ -45,8 +45,10 @@ const ReviewPage = () => {
 
   return (
     <>
-      <div className="max-w-xl mx-auto p-6">
-        <h1 className="text-xl font-semibold mb-4">Review & Submit</h1>
+      <div className="max-w-xl border rounded-md mt-12 mx-auto p-6">
+        <h1 className="text-xl font-semibold text-center underline mb-4">
+          Review & Submit
+        </h1>
 
         <div className="space-y-3 mb-6 text-sm">
           <div>
@@ -74,7 +76,7 @@ const ReviewPage = () => {
         <div className="flex justify-between">
           <button
             onClick={() => router.push("/form/step-2")}
-            className="border px-4 py-2 rounded"
+            className="border px-4 py-2 rounded hover:bg-slate-200 cursor-pointer"
             disabled={submitting}
           >
             Back
@@ -83,7 +85,7 @@ const ReviewPage = () => {
           <button
             onClick={handleSubmit}
             disabled={submitting}
-            className="bg-green-600 text-white px-4 py-2 rounded"
+            className="bg-green-600 hover:bg-green-800 cursor-pointer text-white px-4 py-2 rounded"
           >
             {submitting ? "Submitting..." : "Submit"}
           </button>

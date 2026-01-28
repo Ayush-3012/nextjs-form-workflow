@@ -2,7 +2,16 @@ const STORAGE_KEY = "form-workflow-draft";
 
 export function saveDraft<T extends Record<string, unknown>>(data: T) {
   if (typeof window === "undefined") return;
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+
+  const existing = localStorage.getItem(STORAGE_KEY);
+  const parsed = existing ? JSON.parse(existing) : {};
+
+  const merged = {
+    ...parsed,
+    ...data,
+  };
+
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
 }
 
 export function loadDraft<

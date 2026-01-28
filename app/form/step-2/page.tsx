@@ -120,13 +120,16 @@ const Step2Page = () => {
         </div>
 
         <div className="flex justify-between">
-          <button onClick={handlePrev} className="border px-4 py-2 rounded">
+          <button
+            onClick={handlePrev}
+            className="border cursor-pointer hover:bg-slate-200 px-4 py-2 rounded"
+          >
             Back
           </button>
 
           <button
             onClick={handleNext}
-            className="bg-blue-600 text-white px-4 py-2 rounded"
+            className="bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded cursor-pointer"
           >
             Review
           </button>

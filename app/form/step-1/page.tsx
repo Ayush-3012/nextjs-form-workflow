@@ -104,7 +104,6 @@ const Step1Page = () => {
             <option value="">Select</option>
             <option value="grievance">Grievance</option>
             <option value="support">Support</option>
-            <option value="other">Other</option>
           </select>
           {errors.requestType && (
             <p className="text-red-500 text-sm">{errors.requestType}</p>
@@ -113,7 +112,7 @@ const Step1Page = () => {
 
         <button
           onClick={handleNext}
-          className="bg-blue-600 text-white px-4 py-2 rounded"
+          className="bg-blue-600 hover:bg-blue-800 cursor-pointer text-white px-4 py-2 rounded"
         >
           Next
         </button>
